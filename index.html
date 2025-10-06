@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suvarnakanti Harika - Portfolio</title>
+        <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script type="module">
+        import { createIcons, Home, User, Code, Briefcase, GraduationCap, Mail, Smartphone, Send, Award, ClipboardList, ArrowRight } from 'https://unpkg.com/lucide@latest/dist/esm/lucide.js';
+        createIcons({ icons: { Home, User, Code, Briefcase, GraduationCap, Mail, Smartphone, Send, Award, ClipboardList, ArrowRight } });
+    </script>
+    <link rel="stylesheet"href="style.css">
+    <script src="script.js"></script>
+
+
+    </head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-sm shadow-xl p-4 border-b border-gray-700">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white hover:text-blue-400 transition">S. Harika</a>
+            <div class="flex space-x-4">
+                <a href="#about" class="nav-link text-sm font-medium hidden sm:inline-block">
+                    <i data-lucide="user" class="inline-block w-4 h-4 mr-1"></i> About
+                </a>
+                <a href="#skills" class="nav-link text-sm font-medium hidden sm:inline-block">
+                    <i data-lucide="code" class="inline-block w-4 h-4 mr-1"></i> Skills
+                </a>
+                <a href="#projects" class="nav-link text-sm font-medium hidden sm:inline-block">
+                    <i data-lucide="briefcase" class="inline-block w-4 h-4 mr-1"></i> Projects
+                </a>
+                <a href="#contact" class="nav-link text-sm font-medium">
+                    <i data-lucide="mail" class="inline-block w-4 h-4 mr-1"></i> Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 py-8 md:py-16">
+
+        <!-- Hero/Introduction Section -->
+        <section id="hero" class="text-center mb-16 pt-10">
+            <!-- Profile Image Placeholder (New) -->
+            <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-blue-400 shadow-2xl">
+                <!-- IMPORTANT: మీ ప్రొఫైల్ పిక్చర్ URL తో ఈ ప్లేస్‌హోల్డర్ ఇమేజ్ URL ని మార్చండి -->
+                <img 
+                    src="https://placehold.co/128x128/3b82f6/ffffff?text=Upload+Photo" 
+                    alt="Suvarnakanti Harika Profile Picture Placeholder" 
+                    class="w-full h-full object-cover"
+                    onerror="this.onerror=null; this.src='https://placehold.co/128x128/9CA3AF/ffffff?text=Upload+Photo';"
+                >
+            </div>
+            
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-3 tracking-tight">
+                Suvarnakanti Harika
+            </h1>
+            
+            <!-- Tagline removed as requested -->
+            
+        </section>
+
+        <!-- About/Objective Section -->
+        <section id="about" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="user" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Career Objective
+            </h2>
+            <div class="p-6 bg-gray-700/50 rounded-xl shadow-2xl border border-gray-600">
+                <p class="text-lg leading-relaxed text-gray-300">
+                    My objective is to **secure a position in a company that provides me with a platform to improve my skills, explore new technologies, and contribute to organizational success**. I am driven by learning and ready to apply my knowledge in web development and cloud technologies to impactful projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="code" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Technical Expertise
+            </h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Programming Languages -->
+                <div class="p-4 bg-gray-700/50 rounded-lg shadow-xl border border-gray-600">
+                    <h3 class="font-semibold text-lg text-white mb-2">Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-blue-600/30 text-blue-300 py-1 px-3 rounded-full text-sm">Python</span>
+                        <span class="skill-tag bg-blue-600/30 text-blue-300 py-1 px-3 rounded-full text-sm">JavaScript</span>
+                        <span class="skill-tag bg-blue-600/30 text-blue-300 py-1 px-3 rounded-full text-sm">HTML</span>
+                        <span class="skill-tag bg-blue-600/30 text-blue-300 py-1 px-3 rounded-full text-sm">CSS</span>
+                    </div>
+                </div>
+
+            
+
+                <!-- Tools -->
+                <div class="p-4 bg-gray-700/50 rounded-lg shadow-xl border border-gray-600">
+                    <h3 class="font-semibold text-lg text-white mb-2">Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-yellow-600/30 text-yellow-300 py-1 px-3 rounded-full text-sm">VS Code</span>
+                        <span class="skill-tag bg-yellow-600/30 text-yellow-300 py-1 px-3 rounded-full text-sm">Database Management</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="briefcase" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Key Projects
+            </h2>
+
+            <!-- Project Card -->
+            <div class="p-6 bg-gray-700/50 rounded-xl shadow-2xl border border-gray-600 hover:border-blue-500 transition duration-300">
+                <h3 class="text-2xl font-bold text-white mb-2">Shopping Store Website</h3>
+                <p class="text-sm font-mono text-gray-400 mb-4">Tech Stack: HTML, CSS, JavaScript</p>
+
+                <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                    <li>Developed a **fully responsive shopping store website** featuring an attractive UI and smooth, intuitive navigation.</li>
+                    <li>Designed product showcase pages with interactive layouts using HTML and CSS, focusing on **interactive layouts** to enhance the user experience.</li>
+                    <li>Implemented core JavaScript features, including **image sliders** for product galleries, **form validation** for checkout, and **dynamic product filtering** for efficient browsing.</li>
+                </ul>
+                <div class="mt-4">
+                    <a href="https://example.com/shopping-store" target="_blank" class="text-blue-400 hover:text-blue-300 font-semibold flex items-center">
+                        View Live Demo (Placeholder)
+                        <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Add more project cards here if you have more links -->
+        </section>
+
+        <!-- Experience/Internships Section -->
+        <section id="experience" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="clipboard-list" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Internships
+            </h2>
+
+            <div class="space-y-6">
+                <!-- Internship 1 -->
+                <div class="p-6 bg-gray-700/50 rounded-xl shadow-xl border border-gray-600">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-white">Full Stack Web Development</h3>
+                        <span class="text-sm font-semibold text-blue-400">Virtual Internship</span>
+                    </div>
+                    <ul class="list-disc pl-5 space-y-1 text-gray-300">
+                        <li>Gained expertise in building scalable web applications using **modern front-end and back-end technologies**.</li>
+                        <li>Designed and deployed responsive user interfaces using **HTML, CSS, and React**.</li>
+                        <li>Acquired knowledge in the **design and management of databases**.</li>
+                    </ul>
+                </div>
+
+                <!-- Internship 2 -->
+                <div class="p-6 bg-gray-700/50 rounded-xl shadow-xl border border-gray-600">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-white">AWS Cloud Virtual Internship</h3>
+                        <span class="text-sm font-semibold text-blue-400">Virtual Internship</span>
+                    </div>
+                    <ul class="list-disc pl-5 space-y-1 text-gray-300">
+                        <li>Gained hands-on experience with core AWS services including **EC2, S3, IAM, and VPC**.</li>
+                        <li>Learned to deploy and manage cloud infrastructure, focusing on **scalability, security, and cost optimization**.</li>
+                        <li>Developed a foundational understanding of cloud computing models (**IaaS, PaaS, SaaS**).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="graduation-cap" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Education
+            </h2>
+            <div class="p-6 bg-gray-700/50 rounded-xl shadow-2xl border border-gray-600">
+                <h3 class="text-xl font-bold text-white">Bachelor of Engineering, Computer Science and Engineering</h3>
+                <p class="text-lg text-gray-300">DVR & DR.HS MIC COLLEGE OF TECHNOLOGY, Kanchikacherla, AP</p>
+                <p class="text-md text-gray-400 mt-1">Expected Graduation: 2026 | CGPA: 8.4</p>
+
+                <div class="mt-4 space-y-2">
+                    <p class="text-md text-gray-300">Intermediate: Teja Dvr junior College (85%)</p>
+                    <p class="text-md text-gray-300">Secondary Education: Viswavani Vidyalayam School (98%)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications (SEPARATED as requested) -->
+        <section id="certifications_achievements" class="mb-20 pt-10">
+            <h2 class="text-3xl font-bold section-header text-white">
+                <i data-lucide="award" class="inline-block w-6 h-6 mr-2 text-blue-400"></i> Certifications & Achievements
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                
+                <!-- Certifications Column -->
+                <div class="p-6 bg-gray-700/50 rounded-xl shadow-xl border border-gray-600">
+                    <h3 class="text-2xl font-bold text-white mb-3 border-b border-gray-600 pb-2">Certifications</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>Infosys Springboard – **HTML, CSS AND JAVASCRIPT**</li>
+                        <li>Infosys Springboard – **Learn Programming With Java**-An Interactive Way</li>
+                        <li>TCS Ion Career Edge - **Young Professional**</li>
+                    </ul>
+                </div>
+                
+                
+                <!-- Achievements Column -->
+                 <div class="p-6 bg-gray-700/50 rounded-xl shadow-xl border border-gray-600">
+                    <h3 class="text-2xl font-bold text-white mb-3 border-b border-gray-600 pb-2">Achievements</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                        <li>Participated in a 24-hour **Hackathon on Aptos** organized by RiseIn.</li>
+                    </ul>
+                </div>
+            
+            </div>
+        
+            </section>
+    
+        </section>
+    
+
+    </main>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-gray-900 border-t border-gray-700 p-8 text-center">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-2xl font-bold text-white mb-2">Get In Touch</h3>
+            <p class="text-gray-400 mb-6">I am currently seeking opportunities to grow my skills in web development and cloud engineering.</p>
+            
+            <!-- Send Email Button -->
+            <a href="mailto:harikasuvarnakanti87@gmail.com" class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition duration-300 shadow-lg shadow-blue-500/50">
+                <i data-lucide="send" class="w-5 h-5 mr-3"></i> Send Email
+            </a>
+            
+            <!-- Contact details moved here as requested -->
+            <div class="flex flex-col justify-center space-y-2 text-md font-mono text-gray-400 mt-6 mb-6">
+                <a href="mailto:harikasuvarnakanti87@gmail.com" class="hover:text-blue-400 transition flex items-center justify-center">
+                    <i data-lucide="mail" class="w-4 h-4 mr-2"></i> harikasuvarnakanti87@gmail.com
+                </a>
+                <span class="flex items-center justify-center">
+                    <i data-lucide="smartphone" class="w-4 h-4 mr-2"></i> +91 9059496705
+                </span>
+            </div>
+            
+            <p class="text-gray-500 text-sm mt-8">&copy; 2025 Suvarnakanti Harika Portfolio. Built with HTML and Tailwind CSS.</p>
+        </div>
+    </footer>
+    </body>
+</html>
